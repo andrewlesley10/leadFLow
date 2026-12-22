@@ -1,0 +1,82 @@
+[
+  {
+    "id": "1000",
+    "properties": {
+      "email": "lindsay.blair0@rodriguez0.example.com",
+      "firstname": "Lindsay",
+      "lastname": "Blair",
+      "company": "Rodriguez",
+      "hs_lead_status": "OPEN"
+    }
+  },
+  {
+    "id": "1005",
+    "properties": {
+      "email": "janet.williams5@gardner5.example.com",
+      "firstname": "Janet",
+      "lastname": "Williams",
+      "company": "Gardner",
+      "hs_lead_status": "OPEN"
+    }
+  },
+  {
+    "id": "1010",
+    "properties": {
+      "email": "mitchell.clark10@rodriguez0.example.com",
+      "firstname": "Mitchell",
+      "lastname": "Clark",
+      "company": "Rodriguez",
+      "hs_lead_status": "OPEN"
+    }
+  },
+  {
+    "id": "1015",
+    "properties": {
+      "email": "veronica.bowman15@gardner5.example.com",
+      "firstname": "Veronica",
+      "lastname": "Bowman",
+      "company": "Gardner",
+      "hs_lead_status": "OPEN"
+    }
+  },
+  {
+    "id": "1020",
+    "properties": {
+      "email": "jason.hahn20@rodriguez0.example.com",
+      "firstname": "Jason",
+      "lastname": "Hahn",
+      "company": "Rodriguez",
+      "hs_lead_status": "OPEN"
+    }
+  },
+  {
+    "id": "1025",
+    "properties": {
+      "email": "anna.baker25@gardner5.example.com",
+      "firstname": "Anna",
+      "lastname": "Baker",
+      "company": "Gardner",
+      "hs_lead_status": "OPEN"
+    }
+  },
+  {
+    "id": "1030",
+    "properties": {
+      "email": "daniel.burton30@rodriguez0.example.com",
+      "firstname": "Daniel",
+      "lastname": "Burton",
+      "company": "Rodriguez",
+      "hs_lead_status": "OPEN"
+    }
+  },
+  {
+    "id": "1035",
+    "properties": {
+      "email": "alexander.le35@gardner5.example.com",
+      "firstname": "Alexander",
+      "lastname": "Le",
+      "company": "Gardner",
+      "hs_lead_status": "OPEN"
+    }
+  }
+]

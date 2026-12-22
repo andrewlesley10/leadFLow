@@ -1,0 +1,1 @@
+Suggest a single column field from the label and examples, plus confidence from 0 to 1. "Mailbox" with email addresses suggests email. "Staff count" is unknown. "Occupation" with job titles suggests job_title.

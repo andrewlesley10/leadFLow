@@ -1,0 +1,1 @@
+Use only the supplied homepage. Give industry, size in employees, separate confidence scores 0 to 1 and a short verbatim evidence quote supporting the answer. If missing use unknown. "Our software company has 85 employees" supports technology and 51-200. "We serve 500 students" may indicate education but size is unknown. "Welcome" means both unknown.

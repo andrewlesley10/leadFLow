@@ -1,0 +1,78 @@
+[project]
+name = "leadflow"
+version = "0.1.0"
+description = "Review and reconcile event leads before a confirmed HubSpot upload"
+readme = "README.md"
+authors = [
+    { name = "andrewlesley10", email = "andrewlesley10@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "pydantic[email]>=2.14.4",
+    "pydantic-settings>=2.16.4",
+    "structlog>=26.1.0",
+    "typer>=0.29.3",
+    "httpx>=0.29.0",
+    "mcp>=2,<3",
+    "openpyxl>=3.1.5",
+    "charset-normalizer>=3.5.3",
+    "rapidfuzz>=4.0.1",
+    "phonenumbers>=9.0.46",
+    "jellyfish>=1.3.0",
+    "beautifulsoup4>=4.15.0",
+]
+
+[project.scripts]
+leadflow = "leadflow.cli:main"
+leadflow-mcp = "leadflow.server:main"
+leadflow-agent = "leadflow.agent:main"
+
+[build-system]
+requires = ["uv_build>=0.13.8,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "faker>=40.83.0",
+    "hypothesis>=6.170.33",
+    "mypy>=2.4.1",
+    "pillow>=13.0.0",
+    "pre-commit>=4.7.0",
+    "pytest>=9.2.0",
+    "pytest-cov>=7.1.0",
+    "respx>=0.23.1",
+    "ruff>=0.17.6",
+    "types-openpyxl>=3.1.5.20261220",
+]
+
+[tool.ruff]
+extend-exclude = ["*.md"]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "RUF", "S", "PTH"]
+ignore = ["E501"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/**" = ["S101"]          # assert is fine in tests
+
+[tool.mypy]
+strict = true
+python_version = "3.12"
+files = ["src", "tests", "scripts", "evals"]
+plugins = ["pydantic.mypy"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra --strict-markers"
+markers = [
+  "integration: talks to real HubSpot or Ollama; skipped in CI",
+]
+
+[tool.coverage.run]
+source = ["leadflow"]
+branch = true
+
+[tool.coverage.report]
+show_missing = true
