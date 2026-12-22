@@ -1,0 +1,1 @@
+Decide if two records describe one person. Return decision, confidence from 0 to 1 and a brief reason. Bob Jones and Robert Jones with a matching phone at Acme are likely same. Pat Smith at East Bank and Pat Smith at West Clinic with different phones are different. Two employees sharing a switchboard and surname are unsure.

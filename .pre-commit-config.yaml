@@ -1,0 +1,23 @@
+repos:
+  - repo: local
+    hooks:
+      - id: lint
+        name: Ruff
+        entry: uv run ruff check .
+        language: system
+        pass_filenames: false
+      - id: format
+        name: Formatting
+        entry: uv run ruff format --check .
+        language: system
+        pass_filenames: false
+      - id: types
+        name: Strict types
+        entry: uv run mypy
+        language: system
+        pass_filenames: false
+      - id: tests
+        name: Offline tests
+        entry: uv run pytest --cov=leadflow --cov-fail-under=85
+        language: system
+        pass_filenames: false
